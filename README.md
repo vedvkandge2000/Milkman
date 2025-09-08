@@ -1,6 +1,6 @@
 # 🥛 MilkMate – Daily Milk Delivery Management App
 
-Milkman is a full-stack mobile-first application built to streamline the operations of daily milk delivery services. It connects milkmen and customers through a seamless interface, allowing order placement, delivery tracking, customer management, and real-time status updates.
+Milkmate is a full-stack mobile-first application built to streamline the operations of daily milk delivery services. It connects milkmen and customers through a seamless interface, allowing order placement, delivery tracking, customer management, and real-time status updates.
 
 ---
 
